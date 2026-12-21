@@ -2,3 +2,20 @@ node_modules/
 __pycache__/
 *.pyc
 .DS_Store
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# logs and build output
+*.log
+npm-debug.log*
+coverage/
+dist/
+*.tgz
+
+# editors
+.idea/
+.vscode/

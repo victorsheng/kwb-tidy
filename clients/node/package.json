@@ -2,6 +2,24 @@
   "name": "kwb-tidy",
   "version": "0.1.0",
   "description": "Zero-dependency client and CLI for Kimi WebBridge with automatic tab cleanup",
+  "keywords": [
+    "kimi-webbridge",
+    "kwb",
+    "chrome",
+    "browser-automation",
+    "ai-agent",
+    "tab-cleanup"
+  ],
+  "author": "victor",
+  "homepage": "https://github.com/victorsheng/kwb-tidy#readme",
+  "bugs": {
+    "url": "https://github.com/victorsheng/kwb-tidy/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorsheng/kwb-tidy.git",
+    "directory": "clients/node"
+  },
   "type": "module",
   "main": "./kwb.js",
   "exports": {
@@ -10,6 +28,10 @@
   "bin": {
     "kwb-tidy": "./bin/kwb-tidy.js"
   },
+  "files": [
+    "kwb.js",
+    "bin/"
+  ],
   "engines": {
     "node": ">=18"
   },

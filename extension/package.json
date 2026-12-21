@@ -4,6 +4,17 @@
   "private": true,
   "type": "module",
   "description": "Unofficial Chrome MV3 companion that closes idle tabs in named tab groups.",
+  "author": "victor",
+  "homepage": "https://github.com/victorsheng/kwb-tidy#readme",
+  "bugs": {
+    "url": "https://github.com/victorsheng/kwb-tidy/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorsheng/kwb-tidy.git",
+    "directory": "extension"
+  },
+  "license": "MIT",
   "scripts": {
     "test": "node --test test/"
   }
