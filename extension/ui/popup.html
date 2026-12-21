@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>KWB Tidy</title>
+<style>
+  body { font: 13px system-ui, sans-serif; width: 380px; margin: 8px; }
+  button { margin-right: 6px; }
+  .g { margin: 8px 0 2px; font-weight: 600; }
+  .t { margin-left: 10px; display: flex; justify-content: space-between; gap: 8px; }
+  .t span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .muted { color: #777; }
+  #log { max-height: 160px; overflow: auto; font-size: 12px; }
+</style>
+<div id="status" class="muted"></div>
+<p><button id="sweep">Reclaim idle tabs now</button><button id="pause"></button></p>
+<div id="groups"></div>
+<details><summary>Recent reclaims</summary><div id="log"></div></details>
+<p><a href="#" id="opts">Options</a></p>
+<script type="module" src="popup.js"></script>

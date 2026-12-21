@@ -1,0 +1,10 @@
+{
+  "name": "kwb-tidy-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial Chrome MV3 companion that closes idle tabs in named tab groups.",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

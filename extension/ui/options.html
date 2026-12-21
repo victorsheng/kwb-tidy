@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>KWB Tidy options</title>
+<style>
+  body { font: 14px system-ui, sans-serif; max-width: 560px; margin: 24px; }
+  label { display: block; margin: 14px 0 4px; font-weight: 600; }
+  textarea { width: 100%; height: 80px; }
+</style>
+<h2>KWB Tidy (unofficial)</h2>
+<label for="prefixes">Group title prefixes (one per line)</label>
+<textarea id="prefixes"></textarea>
+<label for="idle">Idle minutes before a tab is closed</label>
+<input id="idle" type="number" min="1" step="1">
+<label><input id="dry" type="checkbox"> Dry run (log only, never close)</label>
+<label><input id="paused" type="checkbox"> Paused</label>
+<p>Groups whose title contains <code>[keep]</code> are never reclaimed.</p>
+<button id="save">Save</button> <span id="msg"></span>
+<script type="module" src="options.js"></script>

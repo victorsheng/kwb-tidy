@@ -1,0 +1,20 @@
+{
+  "name": "kwb-tidy",
+  "version": "0.1.0",
+  "description": "Zero-dependency client and CLI for Kimi WebBridge with automatic tab cleanup",
+  "type": "module",
+  "main": "./kwb.js",
+  "exports": {
+    ".": "./kwb.js"
+  },
+  "bin": {
+    "kwb-tidy": "./bin/kwb-tidy.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}
