@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "KWB Tidy (unofficial)",
   "version": "0.1.0",
-  "description": "Closes idle tabs inside tab groups whose title starts with a configured prefix. Unofficial; not affiliated with Kimi or Moonshot.",
-  "permissions": ["tabs", "tabGroups", "alarms", "storage", "webNavigation"],
+  "description": "Closes idle tabs inside KWB and prefixed tab groups. Unofficial; not affiliated with Kimi or Moonshot.",
+  "permissions": ["tabs", "tabGroups", "alarms", "storage", "webNavigation", "debugger"],
   "background": { "service_worker": "src/background.js", "type": "module" },
   "action": { "default_title": "KWB Tidy", "default_popup": "ui/popup.html" },
   "options_ui": { "page": "ui/options.html", "open_in_tab": true }
